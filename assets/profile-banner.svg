@@ -1,0 +1,71 @@
+<svg width="1280" height="360" viewBox="0 0 1280 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">bird1t GitHub profile</title>
+  <desc id="desc">A clean arcade inspired profile banner.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fbfbfd"/>
+      <stop offset="0.48" stop-color="#eaf8f9"/>
+      <stop offset="1" stop-color="#fff4df"/>
+    </linearGradient>
+    <linearGradient id="dark" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#17151f"/>
+      <stop offset="1" stop-color="#080912"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#17151f" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-15%" y="-20%" width="130%" height="150%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#231c39" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="360" rx="28" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="28" fill="url(#grid)"/>
+
+  <g opacity="0.9">
+    <circle cx="112" cy="86" r="54" fill="#18b7c8" fill-opacity="0.16"/>
+    <circle cx="1132" cy="286" r="70" fill="#f65b8a" fill-opacity="0.15"/>
+    <circle cx="1088" cy="74" r="36" fill="#42b883" fill-opacity="0.2"/>
+  </g>
+
+  <g transform="translate(86 72)" filter="url(#shadow)">
+    <rect width="294" height="200" rx="18" fill="url(#dark)" stroke="#17151f" stroke-width="3"/>
+    <rect x="24" y="26" width="246" height="112" rx="12" fill="#0b0d18" stroke="#333243" stroke-width="3"/>
+    <rect x="48" y="48" width="36" height="16" rx="4" fill="#f65b8a"/>
+    <rect x="94" y="48" width="36" height="16" rx="4" fill="#f4b740"/>
+    <rect x="140" y="48" width="36" height="16" rx="4" fill="#18b7c8"/>
+    <rect x="186" y="48" width="36" height="16" rx="4" fill="#42b883"/>
+    <rect x="48" y="76" width="36" height="16" rx="4" fill="#42b883"/>
+    <rect x="94" y="76" width="36" height="16" rx="4" fill="#18b7c8"/>
+    <rect x="140" y="76" width="36" height="16" rx="4" fill="#f65b8a"/>
+    <rect x="186" y="76" width="36" height="16" rx="4" fill="#f4b740"/>
+    <circle cx="190" cy="118" r="10" fill="#ffffff"/>
+    <rect x="82" y="132" width="92" height="12" rx="6" fill="#42b883"/>
+    <circle cx="72" cy="166" r="19" fill="#11131b" stroke="#3b394a" stroke-width="8"/>
+    <circle cx="212" cy="164" r="16" fill="#ef5b4a"/>
+    <circle cx="248" cy="164" r="16" fill="#f4b740"/>
+  </g>
+
+  <g transform="translate(456 78)">
+    <rect width="142" height="34" rx="17" fill="#17151f"/>
+    <text x="71" y="23" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">PROFILE</text>
+    <text x="0" y="104" fill="#17151f" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="900" letter-spacing="0">bird1t</text>
+    <text x="2" y="154" fill="#575267" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="600">Building small games, one page at a time.</text>
+    <g transform="translate(2 192)">
+      <rect width="104" height="34" rx="8" fill="#f65b8a"/>
+      <text x="52" y="23" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">HTML</text>
+      <rect x="116" width="92" height="34" rx="8" fill="#18b7c8"/>
+      <text x="162" y="23" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">CSS</text>
+      <rect x="220" width="132" height="34" rx="8" fill="#f4b740"/>
+      <text x="286" y="23" text-anchor="middle" fill="#17151f" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">CANVAS</text>
+    </g>
+  </g>
+
+  <g transform="translate(1030 96)">
+    <rect x="0" y="0" width="126" height="126" rx="18" fill="#ffffff" fill-opacity="0.75" stroke="#17151f" stroke-opacity="0.12"/>
+    <circle cx="40" cy="46" r="16" fill="#f65b8a"/>
+    <rect x="64" y="34" width="34" height="24" rx="6" fill="#18b7c8"/>
+    <rect x="28" y="74" width="70" height="12" rx="6" fill="#42b883"/>
+    <rect x="28" y="96" width="48" height="12" rx="6" fill="#f4b740"/>
+  </g>
+</svg>
