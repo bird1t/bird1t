@@ -46,8 +46,7 @@
 ## GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=bird1t&show_icons=true&hide_border=true&rank_icon=github&theme=default" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bird1t&layout=compact&hide_border=true&theme=default" alt="Top languages">
+  <img src="./assets/profile-snapshot.svg" alt="profile snapshot" width="100%">
 </p>
 
 <p align="center">
