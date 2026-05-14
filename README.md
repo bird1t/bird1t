@@ -2,42 +2,48 @@
   <img src="./assets/profile-banner.svg" alt="bird1t profile banner" width="100%">
 </p>
 
-<h1 align="center">Hi, I'm bird1t</h1>
+<h1 align="center">bird1t</h1>
 
 <p align="center">
-  网页小游戏 / 前端交互 / Python 小工具学习中
+  Building small web games, one page at a time.
 </p>
 
 <p align="center">
-  <a href="https://github.com/bird1t/littlegame"><img src="https://img.shields.io/badge/Featured-littlegame-f65b8a?style=for-the-badge&logo=github&logoColor=white" alt="Featured repository"></a>
-  <img src="https://img.shields.io/badge/HTML-Arcade-e34f26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
-  <img src="https://img.shields.io/badge/CSS-UI-1572b6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS">
-  <img src="https://img.shields.io/badge/JavaScript-Canvas-f7df1e?style=for-the-badge&logo=javascript&logoColor=111" alt="JavaScript">
+  <a href="https://github.com/bird1t/littlegame"><img src="https://img.shields.io/badge/Featured-littlegame-f65b8a?style=flat-square&logo=github&logoColor=white" alt="Featured repository"></a>
+  <img src="https://img.shields.io/badge/Focus-Web%20Games-18b7c8?style=flat-square" alt="Focus">
+  <img src="https://img.shields.io/badge/Learning-JavaScript%20Canvas-f4b740?style=flat-square" alt="Learning">
+  <img src="https://img.shields.io/badge/Profile-Open%20Source-42b883?style=flat-square" alt="Open Source">
 </p>
 
 ---
 
-## 关于我
+## Overview
 
-- 正在整理自己的网页小游戏和练手项目。
-- 喜欢把一个小想法做成能直接玩的页面。
-- 目前重点：`HTML`、`CSS`、`JavaScript Canvas`、`Python`。
-- 希望把 GitHub 慢慢经营成作品展示页。
+- Web mini-game learner and front-end interaction explorer.
+- Currently working with `HTML`, `CSS`, `JavaScript Canvas`, and `Python`.
+- I like turning small ideas into playable browser pages.
+- Main project: [littlegame](https://github.com/bird1t/littlegame), a tiny arcade collection for GitHub Pages.
 
-## 代表项目
+## Tech Map
 
-| 项目 | 说明 | 技术 |
-| --- | --- | --- |
-| [littlegame](https://github.com/bird1t/littlegame) | 网页小游戏合集，包含打砖块、大鱼吃小鱼、钢琴块、节奏大师等 | HTML / CSS / JavaScript |
-| [游戏大厅](https://bird1t.github.io/littlegame/) | GitHub Pages 展示入口，适合直接分享试玩 | GitHub Pages |
+<p align="center">
+  <img src="./assets/tech-map.svg" alt="tech map" width="100%">
+</p>
 
-## 技术栈
+## Featured Work
 
-<p>
+| Project | Preview | Stack | Status |
+| --- | --- | --- | --- |
+| [littlegame](https://github.com/bird1t/littlegame) | A collection of browser mini games: brick breaker, fish game, piano tiles, rhythm game, stickman battle | HTML / CSS / JavaScript | Active |
+| [Game Arcade](https://bird1t.github.io/littlegame/) | GitHub Pages entry for playing the games online | GitHub Pages | Live after Pages deployment |
+
+## Toolbox
+
+<p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,python,github,vscode" alt="skills">
 </p>
 
-## GitHub 数据
+## GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=bird1t&show_icons=true&hide_border=true&rank_icon=github&theme=default" alt="GitHub stats">
@@ -48,11 +54,11 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bird1t&theme=github" alt="profile summary">
 </p>
 
-## 正在做
+## Now
 
-- 优化 `littlegame` 的 GitHub Pages 展示。
-- 继续补充更多小游戏。
-- 学习更稳定的前端交互和 Canvas 动画。
+- Improving the `littlegame` GitHub Pages experience.
+- Adding more small games and interaction experiments.
+- Practicing cleaner UI, responsive layouts, and Canvas animation.
 
 ---
 
