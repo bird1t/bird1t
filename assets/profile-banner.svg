@@ -1,71 +1,80 @@
-<svg width="1280" height="360" viewBox="0 0 1280 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">bird1t GitHub profile</title>
-  <desc id="desc">A clean arcade inspired profile banner.</desc>
+<svg width="1280" height="390" viewBox="0 0 1280 390" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">bird1t arcade profile banner</title>
+  <desc id="desc">A bright arcade inspired GitHub profile banner for bird1t.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#fbfbfd"/>
-      <stop offset="0.48" stop-color="#eaf8f9"/>
-      <stop offset="1" stop-color="#fff4df"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="390" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fffafa"/>
+      <stop offset="0.45" stop-color="#e9fbff"/>
+      <stop offset="1" stop-color="#fff1da"/>
     </linearGradient>
-    <linearGradient id="dark" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#17151f"/>
-      <stop offset="1" stop-color="#080912"/>
+    <linearGradient id="cabinet" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#222231"/>
+      <stop offset="1" stop-color="#090a12"/>
     </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" stroke="#17151f" stroke-opacity="0.08" stroke-width="1"/>
-    </pattern>
-    <filter id="shadow" x="-15%" y="-20%" width="130%" height="150%" color-interpolation-filters="sRGB">
-      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#231c39" flood-opacity="0.18"/>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#101322"/>
+      <stop offset="1" stop-color="#05060b"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-25%" width="140%" height="160%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#17151f" flood-opacity="0.18"/>
     </filter>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" stroke="#17151f" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
   </defs>
 
-  <rect width="1280" height="360" rx="28" fill="url(#bg)"/>
-  <rect width="1280" height="360" rx="28" fill="url(#grid)"/>
+  <rect width="1280" height="390" rx="30" fill="url(#bg)"/>
+  <rect width="1280" height="390" rx="30" fill="url(#grid)"/>
 
-  <g opacity="0.9">
-    <circle cx="112" cy="86" r="54" fill="#18b7c8" fill-opacity="0.16"/>
-    <circle cx="1132" cy="286" r="70" fill="#f65b8a" fill-opacity="0.15"/>
-    <circle cx="1088" cy="74" r="36" fill="#42b883" fill-opacity="0.2"/>
+  <circle cx="120" cy="84" r="54" fill="#18b7c8" fill-opacity="0.18"/>
+  <circle cx="1126" cy="296" r="84" fill="#f65b8a" fill-opacity="0.13"/>
+  <circle cx="1112" cy="82" r="36" fill="#42b883" fill-opacity="0.2"/>
+  <circle cx="940" cy="330" r="22" fill="#f4b740" fill-opacity="0.28"/>
+
+  <g transform="translate(86 58)" filter="url(#shadow)">
+    <rect x="0" y="0" width="390" height="270" rx="22" fill="url(#cabinet)" stroke="#17151f" stroke-width="4"/>
+    <rect x="30" y="30" width="330" height="160" rx="14" fill="url(#screen)" stroke="#383747" stroke-width="4"/>
+    <g transform="translate(58 56)">
+      <rect width="42" height="18" rx="4" fill="#f65b8a"/>
+      <rect x="52" width="42" height="18" rx="4" fill="#f4b740"/>
+      <rect x="104" width="42" height="18" rx="4" fill="#18b7c8"/>
+      <rect x="156" width="42" height="18" rx="4" fill="#42b883"/>
+      <rect x="208" width="42" height="18" rx="4" fill="#7c5cff"/>
+      <rect y="32" width="42" height="18" rx="4" fill="#42b883"/>
+      <rect x="52" y="32" width="42" height="18" rx="4" fill="#18b7c8"/>
+      <rect x="104" y="32" width="42" height="18" rx="4" fill="#f65b8a"/>
+      <rect x="156" y="32" width="42" height="18" rx="4" fill="#f4b740"/>
+      <rect x="208" y="32" width="42" height="18" rx="4" fill="#42b883"/>
+    </g>
+    <circle cx="244" cy="142" r="12" fill="#ffffff"/>
+    <rect x="118" y="162" width="120" height="14" rx="7" fill="#42b883"/>
+    <circle cx="88" cy="224" r="31" fill="#11131b" stroke="#3b394a" stroke-width="12"/>
+    <circle cx="270" cy="222" r="22" fill="#ef5b4a"/>
+    <circle cx="322" cy="222" r="22" fill="#f4b740"/>
   </g>
 
-  <g transform="translate(86 72)" filter="url(#shadow)">
-    <rect width="294" height="200" rx="18" fill="url(#dark)" stroke="#17151f" stroke-width="3"/>
-    <rect x="24" y="26" width="246" height="112" rx="12" fill="#0b0d18" stroke="#333243" stroke-width="3"/>
-    <rect x="48" y="48" width="36" height="16" rx="4" fill="#f65b8a"/>
-    <rect x="94" y="48" width="36" height="16" rx="4" fill="#f4b740"/>
-    <rect x="140" y="48" width="36" height="16" rx="4" fill="#18b7c8"/>
-    <rect x="186" y="48" width="36" height="16" rx="4" fill="#42b883"/>
-    <rect x="48" y="76" width="36" height="16" rx="4" fill="#42b883"/>
-    <rect x="94" y="76" width="36" height="16" rx="4" fill="#18b7c8"/>
-    <rect x="140" y="76" width="36" height="16" rx="4" fill="#f65b8a"/>
-    <rect x="186" y="76" width="36" height="16" rx="4" fill="#f4b740"/>
-    <circle cx="190" cy="118" r="10" fill="#ffffff"/>
-    <rect x="82" y="132" width="92" height="12" rx="6" fill="#42b883"/>
-    <circle cx="72" cy="166" r="19" fill="#11131b" stroke="#3b394a" stroke-width="8"/>
-    <circle cx="212" cy="164" r="16" fill="#ef5b4a"/>
-    <circle cx="248" cy="164" r="16" fill="#f4b740"/>
-  </g>
-
-  <g transform="translate(456 78)">
-    <rect width="142" height="34" rx="17" fill="#17151f"/>
-    <text x="71" y="23" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">PROFILE</text>
-    <text x="0" y="104" fill="#17151f" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="900" letter-spacing="0">bird1t</text>
-    <text x="2" y="154" fill="#575267" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="600">Building small games, one page at a time.</text>
-    <g transform="translate(2 192)">
-      <rect width="104" height="34" rx="8" fill="#f65b8a"/>
-      <text x="52" y="23" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">HTML</text>
-      <rect x="116" width="92" height="34" rx="8" fill="#18b7c8"/>
-      <text x="162" y="23" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">CSS</text>
-      <rect x="220" width="132" height="34" rx="8" fill="#f4b740"/>
-      <text x="286" y="23" text-anchor="middle" fill="#17151f" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">CANVAS</text>
+  <g transform="translate(552 78)">
+    <rect x="0" y="0" width="172" height="36" rx="18" fill="#17151f"/>
+    <text x="86" y="24" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">WEB MINI GAMES</text>
+    <text x="0" y="112" fill="#17151f" font-family="Segoe UI, Arial, sans-serif" font-size="82" font-weight="900" letter-spacing="0">bird1t</text>
+    <text x="3" y="162" fill="#575267" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="650">Building small playable worlds in the browser.</text>
+    <g transform="translate(4 204)">
+      <rect width="96" height="34" rx="8" fill="#f65b8a"/>
+      <text x="48" y="23" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="900">HTML</text>
+      <rect x="110" width="86" height="34" rx="8" fill="#18b7c8"/>
+      <text x="153" y="23" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="900">CSS</text>
+      <rect x="210" width="126" height="34" rx="8" fill="#f4b740"/>
+      <text x="273" y="23" text-anchor="middle" fill="#17151f" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="900">CANVAS</text>
+      <rect x="350" width="72" height="34" rx="8" fill="#42b883"/>
+      <text x="386" y="23" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="900">JS</text>
     </g>
   </g>
 
-  <g transform="translate(1030 96)">
-    <rect x="0" y="0" width="126" height="126" rx="18" fill="#ffffff" fill-opacity="0.75" stroke="#17151f" stroke-opacity="0.12"/>
-    <circle cx="40" cy="46" r="16" fill="#f65b8a"/>
-    <rect x="64" y="34" width="34" height="24" rx="6" fill="#18b7c8"/>
-    <rect x="28" y="74" width="70" height="12" rx="6" fill="#42b883"/>
-    <rect x="28" y="96" width="48" height="12" rx="6" fill="#f4b740"/>
+  <g transform="translate(1066 96)" filter="url(#shadow)">
+    <rect width="126" height="126" rx="20" fill="#ffffff" fill-opacity="0.82" stroke="#17151f" stroke-opacity="0.12"/>
+    <circle cx="42" cy="46" r="16" fill="#f65b8a"/>
+    <rect x="66" y="34" width="32" height="24" rx="6" fill="#18b7c8"/>
+    <rect x="28" y="76" width="72" height="12" rx="6" fill="#42b883"/>
+    <rect x="28" y="98" width="48" height="12" rx="6" fill="#f4b740"/>
   </g>
 </svg>

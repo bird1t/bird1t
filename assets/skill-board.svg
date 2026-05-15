@@ -1,0 +1,54 @@
+<svg width="900" height="330" viewBox="0 0 900 330" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">bird1t skill board</title>
+  <desc id="desc">A game styled skill board for front-end and Canvas learning.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f7fbfc"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" stroke="#17151f" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="898" height="328" rx="16" fill="url(#bg)" stroke="#d0d7de"/>
+  <rect x="1" y="1" width="898" height="328" rx="16" fill="url(#grid)"/>
+  <text x="36" y="44" fill="#24292f" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">Skill Board</text>
+  <text x="36" y="70" fill="#57606a" font-family="Segoe UI, Arial, sans-serif" font-size="13">Current learning stats for web mini-game development.</text>
+
+  <g transform="translate(52 102)" font-family="Segoe UI, Arial, sans-serif">
+    <rect width="172" height="160" rx="14" fill="#fff" stroke="#d0d7de"/>
+    <text x="24" y="38" fill="#24292f" font-size="18" font-weight="800">HTML</text>
+    <text x="24" y="64" fill="#57606a" font-size="13">Structure</text>
+    <rect x="24" y="102" width="124" height="14" rx="7" fill="#eaeef2"/>
+    <rect x="24" y="102" width="118" height="14" rx="7" fill="#e34f26"/>
+    <text x="24" y="138" fill="#e34f26" font-size="24" font-weight="900">95</text>
+  </g>
+
+  <g transform="translate(254 102)" font-family="Segoe UI, Arial, sans-serif">
+    <rect width="172" height="160" rx="14" fill="#fff" stroke="#d0d7de"/>
+    <text x="24" y="38" fill="#24292f" font-size="18" font-weight="800">CSS</text>
+    <text x="24" y="64" fill="#57606a" font-size="13">Layout and polish</text>
+    <rect x="24" y="102" width="124" height="14" rx="7" fill="#eaeef2"/>
+    <rect x="24" y="102" width="106" height="14" rx="7" fill="#1572b6"/>
+    <text x="24" y="138" fill="#1572b6" font-size="24" font-weight="900">86</text>
+  </g>
+
+  <g transform="translate(456 102)" font-family="Segoe UI, Arial, sans-serif">
+    <rect width="172" height="160" rx="14" fill="#fff" stroke="#d0d7de"/>
+    <text x="24" y="38" fill="#24292f" font-size="18" font-weight="800">JavaScript</text>
+    <text x="24" y="64" fill="#57606a" font-size="13">Game logic</text>
+    <rect x="24" y="102" width="124" height="14" rx="7" fill="#eaeef2"/>
+    <rect x="24" y="102" width="97" height="14" rx="7" fill="#f4b740"/>
+    <text x="24" y="138" fill="#b97900" font-size="24" font-weight="900">78</text>
+  </g>
+
+  <g transform="translate(658 102)" font-family="Segoe UI, Arial, sans-serif">
+    <rect width="172" height="160" rx="14" fill="#fff" stroke="#d0d7de"/>
+    <text x="24" y="38" fill="#24292f" font-size="18" font-weight="800">Canvas</text>
+    <text x="24" y="64" fill="#57606a" font-size="13">Animation</text>
+    <rect x="24" y="102" width="124" height="14" rx="7" fill="#eaeef2"/>
+    <rect x="24" y="102" width="82" height="14" rx="7" fill="#18b7c8"/>
+    <text x="24" y="138" fill="#18b7c8" font-size="24" font-weight="900">64</text>
+  </g>
+  <text x="52" y="294" fill="#57606a" font-family="Segoe UI, Arial, sans-serif" font-size="13">Next unlock: smoother animation loops, better mobile controls, and stronger game feel.</text>
+</svg>
