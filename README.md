@@ -25,6 +25,12 @@ I'm building a small collection of browser games while learning front-end intera
 - Favorite kind of project: small idea, quick prototype, playable result.
 - Main workbench: [littlegame](https://github.com/bird1t/littlegame).
 
+## Arcade Garden
+
+<p align="center">
+  <img src="./assets/arcade-garden.svg" alt="animated arcade garden with vines and a small flying pet" width="100%">
+</p>
+
 ## Arcade Projects
 
 <p align="center">
